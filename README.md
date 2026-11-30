@@ -11,3 +11,13 @@
 </p>
 
 <!-- Layout and SVG renderer adapted from https://github.com/AVIVASHISHTA29/AVIVASHISHTA29 -->
+
+<details>
+<summary>More about cmndrpaul — John Paul Gonzaga</summary>
+
+Hi, I'm **John Paul Gonzaga** (`cmndrpaul`), a freelance web developer and creator.
+
+- Portfolio: [cmndrpaul.com](https://cmndrpaul.com/) or [johnpaulgonzaga.vercel.app](https://johnpaulgonzaga.vercel.app/)
+- GitHub: [github.com/cmndrpaul](https://github.com/cmndrpaul)
+
+</details>
