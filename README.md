@@ -17,7 +17,7 @@
 
 Hi, I'm **John Paul Gonzaga** (`cmndrpaul`), a freelance web developer and creator.
 
-- Portfolio: [cmndrpaul.com](https://cmndrpaul.com/) or [johnpaulgonzaga.vercel.app](https://johnpaulgonzaga.vercel.app/)
+- Portfolio: [johnpaulgonzaga.vercel.app](https://johnpaulgonzaga.vercel.app/)
 - GitHub: [github.com/cmndrpaul](https://github.com/cmndrpaul)
 
 </details>

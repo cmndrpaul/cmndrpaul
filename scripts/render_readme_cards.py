@@ -170,7 +170,7 @@ def hero():
 </g>
 <g class="f" {d(0.8)}>
   <text x="48" y="88" font-family="{MONO}" font-size="12" fill="{MUTED}">@cmndrpaul</text>
-  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">paulfolio-rho.vercel.app</text>
+  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">johnpaulgonzaga.vercel.app</text>
   <text class="nu" x="334" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
 </g>
 <g transform="translate(520 46) scale({s}) translate(-20 -37)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
